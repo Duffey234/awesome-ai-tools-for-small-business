@@ -30,6 +30,7 @@ Entries were selected for practical use by owners, freelancers and small teams. 
 - [Microsoft Copilot](https://copilot.com/) - AI assistant for drafting, summarizing and researching everyday work. Free tier.
 - [Ollama](https://github.com/ollama/ollama) - Runtime for running language models locally on your own computer. Open source.
 - [Open WebUI](https://github.com/open-webui/open-webui) - Self-hosted chat interface for local and hosted language models. Open source.
+- [Seb AI](https://sebaioffical.lovable.app) - Free AI chat assistant with no sign-up needed, free S1 Mini/S1/S1 Pro/S2/Coder/S3 models and premium S4/S4.1. Free tier.
 
 ## Customer Support
 
