@@ -40,6 +40,7 @@ Entries were selected for practical use by owners, freelancers and small teams. 
 - [Gorgias](https://www.gorgias.com/) - Help desk for online stores that connects support tickets to order information.
 - [Help Scout](https://www.helpscout.com/) - Shared email inbox and help desk for small support teams. Free tier.
 - [Intercom](https://www.intercom.com/) - Customer messaging platform with AI agents that resolve support requests.
+- [QuatroChat](https://quatrochat.com/) - Free live chat widget and shared team inbox for online stores, with optional AI replies.
 - [Tidio](https://www.tidio.com/) - Live chat and customer support platform with an AI agent for answering questions. Free tier.
 - [Vapi](https://vapi.ai/) - Platform for building voice agents that handle phone calls.
 - [Zendesk](https://www.zendesk.com/) - Help desk for managing tickets, knowledge bases and AI-assisted customer service.
