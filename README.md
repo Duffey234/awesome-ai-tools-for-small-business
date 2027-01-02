@@ -105,6 +105,7 @@ Entries were selected for practical use by owners, freelancers and small teams. 
 - [DeepL](https://www.deepl.com/) - Translation and writing service for text and documents. Free tier.
 - [Descript](https://www.descript.com/) - Audio and video editor that lets users edit recordings by editing their transcripts. Free tier.
 - [ElevenLabs](https://elevenlabs.io/) - Speech generation, dubbing and voice agent platform. Free tier.
+- [GenPlenty](https://genplenty.com/) - Turns product photos into short videos using motion prompts and shows the estimated credit cost before generation. Paid.
 - [Grammarly](https://www.grammarly.com/) - Writing assistant for correcting grammar and adjusting tone and clarity. Free tier.
 - [HeyGen](https://www.heygen.com/) - Video generator for avatar-based videos and video translation. Free tier.
 - [Ideogram](https://ideogram.ai/) - Image generator suited to graphics that contain readable text. Free tier.
